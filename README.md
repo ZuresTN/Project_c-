@@ -4,6 +4,22 @@ Application desktop de gestion des livraisons (C++ / Qt Widgets / Oracle), proje
 
 Ce dépôt est le **template commun** : l'écran de connexion, la navigation, le thème et les animations sont prêts ; les cinq modules sont des pages vides que chaque membre développe.
 
+## Aperçu
+
+| Connexion | Accueil (administrateur) |
+|---|---|
+| ![Écran de connexion](docs/screenshots/login.png) | ![Page d'accueil de l'administrateur](docs/screenshots/accueil.png) |
+
+| Page d'un module | Notification |
+|---|---|
+| ![Module Commandes vide](docs/screenshots/commandes.png) | ![Module Livraisons avec une notification](docs/screenshots/livraisons-notification.png) |
+
+Le profil Livreur ne voit que le module Livraisons :
+
+![Page d'accueil du profil Livreur](docs/screenshots/accueil-livreur.png)
+
+Les captures montrent le template sans `config.ini`, d'où l'état « Base de données hors ligne ».
+
 ## Lancer le projet
 
 1. Ouvrir `CMakeLists.txt` dans Qt Creator et choisir le kit **Qt 6.12.1 MinGW 64-bit**.
