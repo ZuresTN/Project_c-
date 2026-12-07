@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>theme.qss</file>
+        <file>fonts/Oxanium.ttf</file>
+        <file>icons/home.svg</file>
+        <file>icons/commandes.svg</file>
+        <file>icons/reclamations.svg</file>
+        <file>icons/livraisons.svg</file>
+        <file>icons/clients.svg</file>
+        <file>icons/livreurs.svg</file>
+        <file>icons/logout.svg</file>
+        <file>icons/search.svg</file>
+    </qresource>
+</RCC>
